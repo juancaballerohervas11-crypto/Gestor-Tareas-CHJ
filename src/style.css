@@ -1,9 +1,27 @@
 .titulo {
   font-family: system-ui, sans-serif;
-  color: #2563eb;
 }
 
-.completada {
+body.oscuro {
+  background-color: #1e293b;
+  color: #e2e8f0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+li.completada span {
   text-decoration: line-through;
   opacity: 0.6;
+}
+
+#error-form {
+  color: #dc2626;
+  font-size: 0.85rem;
+  min-height: 1.1em;
+  margin: 0;
 }
